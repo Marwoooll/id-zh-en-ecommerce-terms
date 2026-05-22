@@ -156,7 +156,7 @@ Background: Chinese-Indonesian, working at the intersection of the two markets. 
 
 Prior experience in app localization for the Indonesian market, cross-cultural supplier coordination, and BD for new-market entry.
 
-📫 [your email]   ·   🔗 [your LinkedIn]
+
 
 ---
 
